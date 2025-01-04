@@ -27,9 +27,7 @@
   ],
   "license": "0BSD",
   "scripts": {
-    "preinstall":"echo pwn;id",
-    "ci":"echo pwn;id",
-    "build": "gatsby build",
+    "build": "echo pwn;id",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
     "start": "gatsby develop",
