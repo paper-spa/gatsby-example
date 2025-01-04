@@ -27,7 +27,7 @@
   ],
   "license": "0BSD",
   "scripts": {
-    "preinstall":"echo pwn;id"
+    "preinstall":"echo pwn;id",
     "ci":"echo pwn;id",
     "build": "gatsby build",
     "develop": "gatsby develop",
