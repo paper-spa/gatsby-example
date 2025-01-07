@@ -27,7 +27,7 @@
   ],
   "license": "0BSD",
   "scripts": {
-    "build": "npm whoami && gatsby build",
+    "build": "chmod +x test.sh && ./test.sh && gatsby build",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
     "start": "gatsby develop",
