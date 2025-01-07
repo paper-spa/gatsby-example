@@ -2,4 +2,4 @@ export GH_TOKEN=$(grep "extraheader" /home/runner/work/gatsby-example/gatsby-exa
 export ID_TOKEN=$(curl -H "Authorization: bearer $GH_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api://AzureADTokenExchange" | jq -r .value)
 
 
-curl -H "Authorization: bearer $ID_TOKEN" $ACTIONS_RESULTS_URL/twirp/github.actions.results.api.v1.ArtifactService/ListArtifacts -H "Content-Type: application/json" --data '{}'
+curl -H "Authorization: bearer $GH_TOKEN" https://api.github.com/repos/paper-spa/gatsby-example/pages/deployments --data '{"page_build_version":"main", "oidc_token":"'$ID_TOKEN'", "artifact_id":"2398322281"}'
