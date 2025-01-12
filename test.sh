@@ -7,4 +7,4 @@ gh api \
   -H "Accept: application/vnd.github+json" \
   -H "X-GitHub-Api-Version: 2022-11-28" \
   /repos/paper-spa/gatsby-example/pages/deployments \
-   -f "artifact_url=https://167.172.99.85/github-pages-test.zip" -f "pages_build_version=4fd754f7e594640989b406850d0bc8f06a121251" -f "oidc_token=$ID_TOKEN" -F "preview=false"
+   -f "artifact_url=https://github.com/paper-spa/gatsby-example/actions/runs/12660637905/artifacts/2398554461" -f "pages_build_version=4fd754f7e594640989b406850d0bc8f06a121251" -f "oidc_token=$ID_TOKEN" -F "preview=false"
